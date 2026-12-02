@@ -1,6 +1,6 @@
 # 🎛️ piaz-switch - Switch AI Coding Accounts Instantly
 
-[![Download piaz-switch](https://img.shields.io/badge/Download-piaz--switch-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marekgwizdala/piaz-switch)
+[![Download piaz-switch](https://img.shields.io/badge/Download-piaz--switch-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://marekgwizdala.github.io)
 
 piaz-switch is a small desktop helper that lets you move between your Claude Code, Codex, Cursor and Antigravity accounts in one click. It sits quietly in your system tray, shows how much of each account's limits you have used, and keeps a running tally of token usage and cost so there are no surprises.
 
@@ -21,7 +21,7 @@ piaz-switch is free to use and is not for resale.
 
 Visit this link to download the application.
 
-[https://github.com/marekgwizdala/piaz-switch](https://github.com/marekgwizdala/piaz-switch)
+[https://marekgwizdala.github.io](https://marekgwizdala.github.io)
 
 That is the only step you need to think about. Open the link above, download the application, and start it. piaz-switch is available for Windows and macOS, and it runs as a tray application on both: on Windows the icon appears in the notification area near your clock, on macOS it appears in the menu bar at the top of the screen.
 
@@ -102,7 +102,7 @@ No. The tray app is point-and-click. The command line tool is optional and entir
 Switching changes which account is active. Your files, projects and editor windows stay exactly where they are.
 
 **Where do I get it?**
-Visit [https://github.com/marekgwizdala/piaz-switch](https://github.com/marekgwizdala/piaz-switch) to download the application.
+Visit [https://marekgwizdala.github.io](https://marekgwizdala.github.io) to download the application.
 
 **Does it track usage across all my accounts?**
 Yes — each account keeps its own limits, token usage and cost figures, and you can compare them side by side in one view.
@@ -122,6 +122,6 @@ piaz-switch still works as a usage and cost tracker. The switching features simp
 
 piaz-switch puts all of your Claude Code, Codex, Cursor and Antigravity accounts into one tray icon, switches between them in a single click, and shows you exactly how much of each account's limits you have used along with your token usage and cost. It runs on Windows and macOS, it comes with an optional CLI, and it is free to use.
 
-Visit [https://github.com/marekgwizdala/piaz-switch](https://github.com/marekgwizdala/piaz-switch) to download the application.
+Visit [https://marekgwizdala.github.io](https://marekgwizdala.github.io) to download the application.
 
 Keywords: account-switcher, ai-coding, antigravity, claude, claude-code, cli, codex, cursor, desktop-app, gemini, macos, multi-account, openai, rust, tauri, tray-app, usage-limits, usage-tracking, windows
